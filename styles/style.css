@@ -12,11 +12,19 @@ body {
 	overflow: hidden;
 }
 
-img,
+/* img,
 video {
 	display: block;
 	width: auto;
 	height: calc(66.666vh - 3px*2);
+	max-width: 100%;
+} */
+
+img,
+video {
+	display: block;
+	width: auto;
+	height: 100%;
 	max-width: 100%;
 }
 
@@ -116,7 +124,7 @@ h1 a {
 	padding: 8px;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
 
 	a:hover,
 	#view *:hover {
@@ -177,19 +185,36 @@ main {
 	position: fixed;
 	top: 50dvh;
 	left: 0;
-	width: calc(100%/3);
+	/* width: calc(100%/3); */
+	width: 100%;
 	padding: 0 8px;
 	z-index: 999;
 }
+
 
 #fields,
 #slide-index>* {
 	display: flex;
 	align-items: flex-start;
+	width: 100%;
 }
 
 #slide-index>* {
 	cursor: pointer;
+}
+
+@media (min-width: 1200px) {
+
+	#fields>*:not(:last-child),
+	#slide-index>*>*:not(:last-child) {
+		width: calc(100%/6);
+	}
+
+	#fields>*:last-child,
+	#slide-index>*>*:last-child {
+		width: 100%;
+	}
+
 }
 
 /* #slide-index>*.hover * {
@@ -200,21 +225,19 @@ main {
 	color: black;
 } */
 
-#slide-index:hover >*:not(.active) * {
+#slide-index:hover>*:not(.active) * {
 	color: var(--dark-grey);
 }
- 
+
 #slide-index>*:hover * {
 	color: black !important;
 }
 
-#fields>*,
 #slide-index>*>* {
-	flex: 1;
+	padding-left: 19.5px;
 }
 
-.indent,
-#slide-index>*>* {
+.indent {
 	margin-left: 19.5px;
 }
 
@@ -232,7 +255,7 @@ main {
 
 .multiple .indent,
 .multiple .more *,
-.credits > * {
+.credits>* {
 	display: none;
 }
 
@@ -295,11 +318,26 @@ body::-webkit-scrollbar {
 	padding-bottom: 3px;
 }
 
-.media {
+/* .media {
 	height: fit-content;
-	width: fit-content;
 	display: flex;
 	align-items: center;
+	position: relative;
+	width: 100%;
+} */
+
+.media {
+	/* height: 66.667vh; */
+	height: 60vh;
+	display: flex;
+	align-items: center;
+	position: relative;
+	width: fit-content;
+}
+
+picture {
+	/* height: 66.667vh; */
+	height: inherit;
 }
 
 .media picture:not(:first-child),
@@ -319,7 +357,7 @@ body::-webkit-scrollbar {
 
 /*responsive*/
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
 
 	h1,
 	h2,
@@ -330,14 +368,25 @@ body::-webkit-scrollbar {
 	}
 
 	img,
-	video {
+	video,
+	picture {
 		height: auto;
-		max-width: 100%;
+		width: 100%;
+	}
+
+	.media {
+		height: auto;
+		width: 100%;
 	}
 
 	.data {
 		width: 100%;
 		/* top: 33.333dvh */
+	}
+
+	#fields>*,
+	#slide-index>*>* {
+		flex: 1;
 	}
 
 	#view-shuffle span:first-child {
@@ -348,8 +397,11 @@ body::-webkit-scrollbar {
 		padding-right: 2px;
 	}
 
-	.indent,
 	#slide-index>*>* {
+		padding-left: 15.5px;
+	}
+
+	.indent {
 		margin-left: 15.5px;
 	}
 

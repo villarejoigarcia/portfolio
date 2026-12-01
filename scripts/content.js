@@ -38,7 +38,7 @@ const content = {
       ],
       hideImage: true,
       media: [
-        { type: "video", src: "images/ianabecasis_social_1.webm" },
+        { type: "video", src: "images/ianabecasis_social_1.webm", poster: "images/ianabecasis_1.webp" },
         { type: "video", src: "images/ianabecasis_social_2.webm" },
         { type: "video", src: "images/ianabecasis_social_3.webm" },
         { type: "image", src: "images/ianabecasis_social_5.webp" },
@@ -72,7 +72,7 @@ const content = {
         "Graphic design",
       ],
       media: [
-        { type: "video", src: "images/lamanso_vinilo_1.webm" },
+        { type: "video", src: "images/lamanso_vinilo_1.webm", poster: "images/lamanso_vinilo_1.webp" },
         { type: "image", src: "images/lamanso_vinilo_2.webp" },
         { type: "image", src: "images/lamanso_vinilo_3.webp" },
         { type: "video", src: "images/lamanso_vinilo_4.webm" },
@@ -101,7 +101,7 @@ const content = {
     },
     {
       year: "2026",
-      client: "P.A.R",
+      client: "Ajuntament de Barcelona",
       services: [
         "Motion",
       ],
@@ -109,7 +109,7 @@ const content = {
         "Campaign by P.A.R",
       ],
       media: [
-        { type: "video", src: "images/orgull_1.webm" },
+        { type: "video", src: "images/orgull_1.webm", poster: "images/orgull_1.webp" },
         { type: "video", src: "images/orgull_2.webm" },
         { type: "video", src: "images/orgull_3.webm" },
         { type: "video", src: "images/orgull_4.webm" },
@@ -136,7 +136,7 @@ const content = {
         target: "_blank"
       },
       media: [
-        { type: "video", src: "images/macarenapozzuto_1.webm" },
+        { type: "video", src: "images/macarenapozzuto_1.webm", poster: "images/macarenapozzuto_1.webp" },
         // { type: "video", src: "images/macarenapozzuto_2.webm" },
         // { type: "video", src: "images/macarenapozzuto_3.webm" },
         { type: "video", src: "images/macarenapozzuto_4.webm" },
