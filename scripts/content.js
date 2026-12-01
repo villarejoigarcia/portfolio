@@ -297,12 +297,12 @@ const content = {
         "Code"
       ],
       media: [
-        { type: "image", src: "images/axvgarcia_entorns_5.webp", srcMobile: "images/axvgarcia_entorns_5_1080.webp" },
-        { type: "image", src: "images/axvgarcia_entorns_6.webp", srcMobile: "images/axvgarcia_entorns_6_1080.webp" },
-        { type: "image", src: "images/axvgarcia_entorns_7.webp", srcMobile: "images/axvgarcia_entorns_7_1080.webp" },
-        { type: "image", src: "images/axvgarcia_entorns_8.webp", srcMobile: "images/axvgarcia_entorns_8_1080.webp" },
-        { type: "image", src: "images/axvgarcia_entorns_9.webp", srcMobile: "images/axvgarcia_entorns_9_1080.webp" },
-        { type: "image", src: "images/axvgarcia_entorns_10.webp", srcMobile: "images/axvgarcia_entorns_10_1080.webp" }
+        { type: "image", src: "images/axvgarcia_entorns_5.webp" },
+        { type: "image", src: "images/axvgarcia_entorns_6.webp" },
+        { type: "image", src: "images/axvgarcia_entorns_7.webp" },
+        { type: "image", src: "images/axvgarcia_entorns_8.webp" },
+        { type: "image", src: "images/axvgarcia_entorns_9.webp" },
+        { type: "image", src: "images/axvgarcia_entorns_10.webp" }
       ],
       link: {
         url: "https://www.entorns.io",
@@ -317,11 +317,11 @@ const content = {
         "Identity"
       ],
       media: [
-        { type: "image", src: "images/villarejoigarcia_lesmonades_1.webp", srcMobile: "images/villarejoigarcia_lesmonades_1_1080.webp" },
-        { type: "image", src: "images/villarejoigarcia_lesmonades_2.webp", srcMobile: "images/villarejoigarcia_lesmonades_2_1080.webp" },
-        { type: "image", src: "images/villarejoigarcia_lesmonades_3.webp", srcMobile: "images/villarejoigarcia_lesmonades_3_1080.webp" },
-        { type: "image", src: "images/villarejoigarcia_lesmonades_4.webp", srcMobile: "images/villarejoigarcia_lesmonades_4_1080.webp" },
-        { type: "image", src: "images/villarejoigarcia_lesmonades_5.webp", srcMobile: "images/villarejoigarcia_lesmonades_5_1080.webp" },
+        { type: "image", src: "images/villarejoigarcia_lesmonades_1.webp" },
+        { type: "image", src: "images/villarejoigarcia_lesmonades_2.webp" },
+        { type: "image", src: "images/villarejoigarcia_lesmonades_3.webp" },
+        { type: "image", src: "images/villarejoigarcia_lesmonades_4.webp" },
+        { type: "image", src: "images/villarejoigarcia_lesmonades_5.webp" },
         { type: "video", src: "images/villarejoigarcia_lesmonades_1.mp4" },
       ]
     },
@@ -338,9 +338,9 @@ const content = {
         { type: "video", src: "images/axvgarcia_polbordas_2.mp4", poster: "images/axvgarcia_polbordas_1.webp" },
         { type: "video", src: "images/axvgarcia_polbordas_4.mp4", poster: "images/axvgarcia_polbordas_3.webp" },
         { type: "video", src: "images/axvgarcia_polbordas_6.mp4", poster: "images/axvgarcia_polbordas_5.webp" },
-        { type: "image", src: "images/axvgarcia_polbordas_7.webp", srcMobile: "images/axvgarcia_polbordas_7_1080.webp" },
+        { type: "image", src: "images/axvgarcia_polbordas_7.webp"},
         { type: "video", src: "images/axvgarcia_polbordas_8.mp4" },
-        { type: "image", src: "images/axvgarcia_polbordas_9.webp", srcMobile: "images/axvgarcia_polbordas_9_1080.webp" },
+        { type: "image", src: "images/axvgarcia_polbordas_9.webp" },
         { type: "video", src: "images/axvgarcia_polbordas_10.mp4" }
       ]
     },
@@ -446,13 +446,13 @@ const content = {
         "Graphic design",
       ],
       media: [
-        { type: "image", src: "images/axvgarcia_lenais_1.webp", srcMobile: "images/axvgarcia_lenais_1_1080.webp" },
-        { type: "image", src: "images/axvgarcia_lenais_2.webp", srcMobile: "images/axvgarcia_lenais_2_1080.webp" },
+        { type: "image", src: "images/axvgarcia_lenais_1.webp" },
+        { type: "image", src: "images/axvgarcia_lenais_2.webp" },
         { type: "video", src: "images/axvgarcia_lenais_3.mp4" },
-        { type: "image", src: "images/axvgarcia_lenais_4.webp", srcMobile: "images/axvgarcia_lenais_4_1080.webp" },
-        { type: "image", src: "images/axvgarcia_lenais_5.gif", srcMobile: "images/axvgarcia_lenais_5_1080.gif" },
-        { type: "image", src: "images/axvgarcia_lenais_6.webp", srcMobile: "images/axvgarcia_lenais_6_1080.webp" },
-        { type: "image", src: "images/axvgarcia_lenais_7.webp", srcMobile: "images/axvgarcia_lenais_7_1080.webp" }
+        { type: "image", src: "images/axvgarcia_lenais_4.webp" },
+        { type: "image", src: "images/axvgarcia_lenais_5.gif" },
+        { type: "image", src: "images/axvgarcia_lenais_6.webp" },
+        { type: "image", src: "images/axvgarcia_lenais_7.webp" }
       ]
     },
     {
@@ -462,8 +462,8 @@ const content = {
         "Identity",
       ],
       media: [
-        { type: "image", src: "images/axvgarcia_entorns_3.webp", srcMobile: "images/axvgarcia_entorns_3_1080.webp" },
-        { type: "image", src: "images/axvgarcia_entorns_1.webp", srcMobile: "images/axvgarcia_entorns_1_1080.webp" },
+        { type: "image", src: "images/axvgarcia_entorns_3.webp" },
+        { type: "image", src: "images/axvgarcia_entorns_1.webp" },
         { type: "image", src: "images/entorns_2.webp"},
         { type: "image", src: "images/entorns_4.webp"},
         { type: "image", src: "images/entorns_5.webp"},
@@ -480,9 +480,9 @@ const content = {
         "Identity"
       ],
       media: [
-        { type: "image", src: "images/axvgarcia_muyinestable_1.webp", srcMobile: "images/axvgarcia_muyinestable_1_1080.webp" },
-        { type: "image", src: "images/axvgarcia_muyinestable_2.gif", srcMobile: "images/axvgarcia_muyinestable_2_1080.gif" },
-        { type: "image", src: "images/axvgarcia_muyinestable_3.webp", srcMobile: "images/axvgarcia_muyinestable_3_1080.webp" }
+        { type: "image", src: "images/axvgarcia_muyinestable_1.webp" },
+        { type: "image", src: "images/axvgarcia_muyinestable_2.gif" },
+        { type: "image", src: "images/axvgarcia_muyinestable_3.webp" }
       ]
     },
     // {
