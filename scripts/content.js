@@ -370,7 +370,7 @@ const content = {
         // { type: "image", src: "images/axvgarcia_sergirabasa_2.webp", srcMobile: "images/axvgarcia_sergirabasa_2_1080.webp" },
         // { type: "image", src: "images/axvgarcia_sergirabasa_3.webp", srcMobile: "images/axvgarcia_sergirabasa_3_1080.webp" },
         // { type: "image", src: "images/axvgarcia_sergirabasa_4.webp", srcMobile: "images/axvgarcia_sergirabasa_4_1080.webp" }
-        { type: "video", src: "images/sergirabasa_1.webm" }
+        { type: "video", src: "images/sergirabasa_1.webm", poster: "images/sergirabasa_1.webp"  }
       ],
       link: {
         url: "https://www.sergirabasa.com",
